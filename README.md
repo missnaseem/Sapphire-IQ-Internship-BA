@@ -66,7 +66,7 @@ This dashboard is designed in a simple and easy-to-understand management dashboa
   
 
 ## 9. Limitations
-- The analysis is based inly on the available dataset and its recorded fields.
+- The analysis is based only on the available dataset and its recorded fields.
 - The dataset does not provide the exact reasons behind returned and cancelled orders.
 - The dashboard does not forecast future sales or profits.
 - The analysis does not compare Amazon's performance with other performance.
