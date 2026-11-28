@@ -44,33 +44,33 @@ This dashboard is designed in a simple and easy-to-understand management dashboa
 
 
 ## 6. Key findings
-1. PROFIT MARGIN TREND : The profit margin was around 21% in 2024. It dropped to 14% in first half of 2025 and increased to 22% by the second half of 2025.
-2. CATEGORY PERFORMANCE : Electronics and mobiles is the largest category in terms of sales and profit, with approximately 12.36 CR recorded sales. Pantry and groceries has the lowest sales.
-3. ORDER STATUS : 81.47% of orders were delivered , while total 9.85% were returned[4.85%] and cancelled[5%]. The value of returned and cancelled orders is approximately 1.56 CR , which represents 10.04% of total sales.
-4. PAYMENT AND GEOGRAPHIC PERFORMANCE : UPI is the largest payment method by sales contributing approximately 7.8 CR . Amazon FBA leads in fulfillment sales, contributing approximately 10.7 CR. Maharashtra is the leading state in sales and profit , with approximately 2.9 CR in sales and kerala is the lowest performing state in sales and profits.
+1. PROFIT MARGIN TREND : The profit margin remained around 21% in 2024. It declined to approximately 14% in first half of 2025, before recovering to approximately 22% by the second half of 2025. This indicates a significant improvement in profitability during the latter half of the year.
+2. CATEGORY PERFORMANCE : Electronics and mobiles is the largest category in terms of sales and profit, generating approximately 12.36 CR recorded sales. Pantry and groceries has the lowest sales contribution , indicating an opportunity to investigate its product demand and performance.
+3. ORDER STATUS : out of 10,000 orders, 81.47% of were delivered , while 4.85% were returned and 5.0% were cancelled. The recorded sales value associated with returned and cancelled orders is approximately 1.56 CR , which represents 10.04% of total sales. This value is an exposure indicator, not a confirmed financial loss. 
+4. PAYMENT AND GEOGRAPHIC PERFORMANCE : UPI is the leading payment method, contributing approximately 7.8 crore in sales . Amazon FBA leads fulfillment sales with contributing approximately 10.7 crore. Maharashtra is the leading state in sales and profit , generating approximately 2.9 crore in sales , Kerala has the lowest recorded sales and profits.
 
    
 ## 7. Recommendations
-1. IMPROVE PROFIT MARGIN - Focus on controlling costs and maintaining the profit margin , especially during months when it decreases.
-2. IMPROVE LOW-SELLING CATEGORIES - The business should check its demand , product range and pricing. Increase promotions and customer reviews of product for better product performance.
-3. MANAGE AND REDUCE RETURNS AND CANCELLETAIONS - Identify the reasons behind returns and cancellations and take necessary steps to reduce them.
-4. IMPROVE DELIVERY PERFORMANCE - Focus on better order handling and deliveries to increase successful deliveries and reduce returns and customer complaints.
-5. FOCUS ON HIGH SELLING STATES - Maintain sales and good performance in Maharashtra and explore opportunities to increase sales in other states by exploring market , understanding competitor strategy and increasing manpower which will help business to improve its turnover and market capital.  
-
+1. IMPROVE PROFIT MARGIN - Monitor monthly profit margins and investigate periods of decline . Review operating costs, pricing and product- level profitability to identify opportunity to maintain stronger margins.
+2. IMPROVE LOW-SELLING CATEGORIES - Examine demand , product assortment and pricing in lower-performing categories such as pantry & groceries . Test targeted promotions and improve product information and customer reviews to support category growth.
+3. REDUCE RETURNS AND CANCELLETAIONS - Analyze returns and cancellations patterns by category and product . Investigate possible causes such as product quality , inaccurate descriptions , delivery issues and order cancellations before implementing corrective measures. 
+4. IMPROVE DELIVERY PERFORMANCE - Review fulfillment and delivery outcome across shipping methods, identify operating bottleneck and improve order handling , dispatch processes and delivery coordination to support successful order comlpetion.
+5. FOCUS ON HIGH SELLING STATES - Maintain the strong performance of Maharashtra through effective inventory and service planning, investigate demand and competition in lower-performing states such as Kerala to identify realistic opportunities for expansion. 
    
 ## 8. How to use the dashboard
-- The dashboard can be used to understand key performance indicators including , sales, profits, orders, profit margin, return rate and cancellation rate.
-- Use the charts to compare monthly sales, profit and category performance.
-- TOP 10 filters are applied on category wise performance charts and state wise performing charts that helps to identify high performing parts of business.
-- Slicers are present in objective sheets which have detailed analysis of business that helps to filter the data according to the requirements.
-- clear the filters to return to the full chart views.
+- Use the KPI cards to understand key performance indicators, including total sales, total profit, total orders, profit margin, return rate and cancellation rate .
+- Use the charts to compare monthly sales, profit and category performance. top selling products , order status , payment methods, fulfillment methods and state-wise performance.
+- TOP 10 filters are applied to the relevant product and state performance analyses to identify leading performers.
+- Slicers are available in the objective sheets to filter detailed analysis according to the selected criteria.  
+- clear the  applied filters to return to the full dataset view.
   
 
 ## 9. Limitations
-- The dashboard is based on the available dataset.
-- It does not explain the exact reasons behind returned and cancelled orders.
-- It does not predict future sales and profits.
-- It does not compare AMAZON'S performance with other companies.
-- The value of returned and cancelled orders is not confirmed as actual financial loss.
+- The analysis is based inly on the available dataset and its recorded fields.
+- The dataset does not provide the exact reasons behind returned and cancelled orders.
+- The dashboard does not forecast future sales or profits.
+- The analysis does not compare Amazon's performance with other performance.
+- The recorded sales value associated with returned and cancelled orders is not confirmed as an actual financial loss.
+- This project was developed using Microsoft Excel Online. Some advanced desktop excel features and formatting controls were limited in the online environment . These limitations affected certain dashboard customization and slicer operation. Despite these constraints , the project includes KPI calculations , pivot tables , charts interactive filters where supported and separate objective-based analyses.  
   
 
