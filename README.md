@@ -34,7 +34,8 @@ This dashboard is designed in a simple and easy-to-understand management dashboa
 
   
 ## 5. Dashboard preview
-- RAW DATA - [Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/35541806/Amazon.Sales.Data.India.xlsx)
+- ORIGINAL DATASET - [Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/35541806/Amazon.Sales.Data.India.xlsx)
+- DASHBOARD .XLXS FILE - [Amazon Sales Data dashboard file.xlsx](https://github.com/user-attachments/files/35550555/Amazon.Sales.Data.dashboard.file.xlsx)
 - DASHBOARD PDF - [Amazon Sales Data India (1).pdf](https://github.com/user-attachments/files/35541982/Amazon.Sales.Data.India.1.pdf)
 - DASHBOARD SCREENSHOT- <img width="1282" height="762" alt="image" src="https://github.com/user-attachments/assets/43ff9909-8d10-4b84-86e9-d1fb78fc8153" />
 - OBJECTIVES SCREENSHOTS- <img width="1250" height="719" alt="image" src="https://github.com/user-attachments/assets/58b3130b-726e-4dce-a713-56e24e0bf600" />
