@@ -1,4 +1,5 @@
-#  **Student:** SABOORA NASEEM  |  **Tool used:** EXCEL
+# Supermart Grocery Sales Dashboard
+**Student:** SABOORA NASEEM | **Tool used:** Excel
 
 ## 1. Project overview :
 - The Supermart Grocery business has sales data , but management needs a simple way to understand its overall business performance.
