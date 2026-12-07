@@ -10,10 +10,10 @@
 - Number of columns : 12
 - Date range : 1/1/2015 - 1/12/2018
 - each section of the brief asked for :
-- understand overall sales performance. 
-- understand product performance.
-- understand profit and discount.
-- understand geopraphic performance.
+1. understand overall sales performance.
+2. understand product performance.
+3. understand profit and discount.
+4. understand geopraphic performance.
 
 
 ## 3. Data preparation- 
