@@ -1,3 +1,33 @@
+#  **Student:** SABOORA NASEEM  |  **Tool used:** EXCEL
+
+## 1. Project overview :
+- The Supermart Grocery business has sales data , but management needs a simple way to understand its overall business performance.
+- Currently, important information about sales , profit , products , discounts and geographical performance is spread across the dataset.
+- Management needs an interactive dashboard that converts raw sales data into meaningful insights , helping them identify business performance and make informed decisions without manually examining the complete dataset.
+
+## 2. Dataset 
+- Number of rows : 9,995
+- Number of columns : 12
+- Date range : 1/1/2015 - 1/12/2018
+- each section of the brief asked for :
+- understand overall sales performance. 
+- understand product performance.
+- understand profit and discount.
+- understand geopraphic performance.
+
+
+## 3. Data preparation- 
+Checks done: No missing and duplicate values are found.
+
+- Fields I created: 
+1. order_month column is created using exisiting order_date column to analyze monthly sales and profitability trends.
+2. converted transaction dates into month-year format ( JAN-15 ).
+
+-  Number Formatting :
+1. Sales column - Applied Indian Rupee currency formatting.
+2. Profit column - Applied Indian rupee currency formatting.
+
+- How I treated cancelled and returned orders: no cancelled and returned orders data found.
 
 
 
