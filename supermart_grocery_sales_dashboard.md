@@ -11,7 +11,7 @@
 - Number of rows : 9,995
 - Number of columns : 12
 - Date range : 1/1/2015 - 1/12/2018
-- each section of the brief asked for :
+- Each section of the brief asked for :
 1. understand overall sales performance.
 2. understand product performance.
 3. understand profit and discount.
@@ -39,3 +39,9 @@ Checks done: No missing and duplicate values are found.
 4. Total orders =COUNTA of all order_ids.
 5. Average order value = total sales/number of orders.
 - [NOTE - FORMULAS ARE USED IN WORKSHEETS AT REQUIRED PLACES ACCORDING TO THE CELL REFERENCES]
+
+
+## 5.DASHBOARD PREVIEW
+- original dataset : [Supermart Grocery Sales - Retail Analytics Dataset.xlsx](https://github.com/user-attachments/files/36029738/Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.xlsx)
+- OBJECTIVE SCREENSHOTS:
+- OBJ 1 - <img width="1172" height="715" alt="image" src="https://github.com/user-attachments/assets/f500effe-a745-4f23-8b08-11f1a2eb95df" />
