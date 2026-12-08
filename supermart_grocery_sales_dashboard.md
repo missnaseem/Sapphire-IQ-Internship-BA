@@ -44,6 +44,6 @@ Checks done: No missing and duplicate values are found.
 ## 5.DASHBOARD PREVIEW
 - original dataset : [Supermart Grocery Sales - Retail Analytics Dataset.xlsx](https://github.com/user-attachments/files/36029738/Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.xlsx)
 - OBJECTIVE SCREENSHOTS:
-- OBJ 1 - <img width="1033" height="632" alt="image" src="https://github.com/user-attachments/assets/ef342f48-1686-4562-9f88-55c14a1897a5" />
+- OBJ 1 - <img width="1378" height="798" alt="image" src="https://github.com/user-attachments/assets/c5c06c88-922a-4b3e-a91b-265b704321e6" />
 - OBJ 2 - <img width="1817" height="568" alt="image" src="https://github.com/user-attachments/assets/799c2a0d-fefe-4e40-9ec9-4c2c6980fc93" />
 
