@@ -5,6 +5,7 @@
 - The Supermart Grocery business has sales data , but management needs a simple way to understand its overall business performance.
 - Currently, important information about sales , profit , products , discounts and geographical performance is spread across the dataset.
 - Management needs an interactive dashboard that converts raw sales data into meaningful insights , helping them identify business performance and make informed decisions without manually examining the complete dataset.
+  
 
 ## 2. Dataset 
 - Number of rows : 9,995
@@ -29,3 +30,12 @@ Checks done: No missing and duplicate values are found.
 2. Profit column - Applied Indian rupee currency formatting.
 
 - How I treated cancelled and returned orders: no cancelled and returned orders data found.
+
+
+## 4. KPI definitions
+1. Total Sales = =SUM('RAW DATA'!H2:H9995) ; sum of total sales.
+2. Total profits = =SUM('RAW DATA'!J2:J9995) : sum of total profit.
+3. Profit Margin % = =SUM('RAW DATA'!J2:J9995)/SUM('RAW DATA'!H2:H9995) ; profits/sales.
+4. Total orders =COUNTA of all order_ids.
+5. Average order value = total sales/number of orders.
+- [NOTE - FORMULAS ARE USED IN WORKSHEETS AT REQUIRED PLACES ACCORDING TO THE CELL REFERENCES]
