@@ -77,7 +77,6 @@ Checks done: No missing and duplicate values are found.
 
 
 ## 7.Business Recommendations
-
 1. OPTIMIZE PRODUCT CATEGORY PERFORMANCE : maintain strong inventory availability for eggs , meat and fish as it generates the highest category sales. Focus on expanding the snacks category , which generates the highest profit and profit margin despite lower sales than eggs, meat and fish. Investigate the cost structure and pricing strategy of oil and masalas to identify opportunities in improvising profits
 
 2. IMPROVE DISCOUNT STRATEGIES : Review discount policies across categories, particularly Beverages, which has the highest average discount but comparatively lower profit. Analyze product-level profitability before introducing additional discounts. Consider testing targeted promotions instead of applying similar discount strategies across all categories.
@@ -90,18 +89,22 @@ Checks done: No missing and duplicate values are found.
 
 
  ## 8.Expected Business impact 
-
  These recommendations aim to improve category profitability, optimize discount allocation, strengthen regional sales performance , improve inventory planning  and support data-driven business decisions.
 
 
  ## 9.How to use Dashboard
-
  The Supermart grocery sales dashboard provides an interactive overview of business performance across sales, profitability, product categories, regions, cities and time.
  - KPI indicators: KPI's show total sales, total profits, regional performance, city performance, total orders and average order value.
  - Analyze sales trends: use the sales trend chart to understand the changes in sales and profits over time. sales trend can be tracked from 2015 to 2018 using the quarterly, half yearly and annual sales table.
  - Explore product performance : Examine category wise sales, profit , and discount patterns to identify high performing and low performing categories. Review the discount vs profit scatter plot to explore the relationship between average discounts and category level profit.
  - Detailed worksheets : navigate through the detailed worksheets to examine the underlying pivot tables, calculations, slicers and detailed analysis.
 
+
+## 10. Project Limitations
+1. Limited data availability - The analysis is completely based on the fields provided in the dataset. Information such as inventory , costs , operating expenses and marketing expenditure is not included.
+2. Discount analysis - The relationship between discounts and profit is does not establish a causation . other factors like product cost and sales volume may influence profits.
+3. Predictive analysis - The project focuses in historical data analysis and does not include sales forecasting or predictive modeling .
+4. Online environment - The project was developed using excel online . Due to its limitations , slicers could not be added to the dashboard. The dashboard provides summary of findings. Detailed analysis , pivot tables, charts and slicers are available on the individual objective worksheets. 
 
 
 
