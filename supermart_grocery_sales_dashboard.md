@@ -43,7 +43,7 @@ Checks done: No missing or duplicate values are found.
 
 ## 5.DASHBOARD PREVIEW
 - original dataset : [Supermart Grocery Sales - Retail Analytics Dataset.xlsx](https://github.com/user-attachments/files/36029738/Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.xlsx)
-- DASHBOARD .XLSX FILE - [Supermart Grocery Sales SN WORKBOOK.pdf](https://github.com/user-attachments/files/36117596/Supermart.Grocery.Sales.SN.WORKBOOK.pdf)
+- DASHBOARD .XLSX FILE -[Supermart Grocery Sales SN WORKBOOK.xlsx](https://github.com/user-attachments/files/36265999/Supermart.Grocery.Sales.SN.WORKBOOK.xlsx)
 - DASHBOARD PDF -[Supermart Grocery Sales SN WORKBOOK.pdf](https://github.com/user-attachments/files/36256790/Supermart.Grocery.Sales.SN.WORKBOOK.pdf)
 - DASHBOARD PREVIEW - <img width="1696" height="734" alt="image" src="https://github.com/user-attachments/assets/f1606d3b-4279-4f73-83cd-4bf94aa9cda4" />
 - OBJECTIVE SCREENSHOTS:
