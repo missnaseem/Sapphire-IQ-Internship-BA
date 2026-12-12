@@ -45,11 +45,11 @@ Checks done: No missing and duplicate values are found.
 - original dataset : [Supermart Grocery Sales - Retail Analytics Dataset.xlsx](https://github.com/user-attachments/files/36029738/Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.xlsx)
 - DASHBOARD .XLSX FILE - [Supermart Grocery Sales SN WORKBOOK.pdf](https://github.com/user-attachments/files/36117596/Supermart.Grocery.Sales.SN.WORKBOOK.pdf)
 - DASHBOARD PDF - [Supermart Grocery Sales SN WORKBOOK.pdf](https://github.com/user-attachments/files/36117217/Supermart.Grocery.Sales.SN.WORKBOOK.pdf)
-- DASHBOARD PREVIEW - <img width="1918" height="901" alt="image" src="https://github.com/user-attachments/assets/92cf54f7-7c5b-4ce3-ab73-863d09622df0" />
+- DASHBOARD PREVIEW - <img width="1696" height="734" alt="image" src="https://github.com/user-attachments/assets/f1606d3b-4279-4f73-83cd-4bf94aa9cda4" />
 - OBJECTIVE SCREENSHOTS:
 - OBJ 1 - <img width="1378" height="798" alt="image" src="https://github.com/user-attachments/assets/c5c06c88-922a-4b3e-a91b-265b704321e6" />
 - OBJ 2 - <img width="1729" height="571" alt="image" src="https://github.com/user-attachments/assets/0e8edd12-0550-4907-816e-43f58ee290da" />
-- OBJ 3 - <img width="1898" height="721" alt="image" src="https://github.com/user-attachments/assets/04e8f829-808a-400b-8d05-68cc23f6ee78" />
+- OBJ 3 - <img width="1907" height="696" alt="image" src="https://github.com/user-attachments/assets/a4652cf6-4d5b-4d11-8302-a08817725467" />
 - OBJ 4 - <img width="1558" height="736" alt="image" src="https://github.com/user-attachments/assets/25875746-fa05-412a-b653-9c6c95cec295" />
 
 
