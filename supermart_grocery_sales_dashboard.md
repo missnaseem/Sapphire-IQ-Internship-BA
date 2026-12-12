@@ -54,20 +54,48 @@ Checks done: No missing and duplicate values are found.
 
 
 ## 6. Key findings
-- OVERALL BUSINESS PERFORMANCE :1. Total sales reached ₹ 14,956,982 , generating a total profit of ₹ 37,47,121 with profit margin approximately 25.02% .
+- OVERALL BUSINESS PERFORMANCE :
+1. Total sales reached ₹ 14,956,982 , generating a total profit of ₹ 37,47,121 with profit margin approximately 25.02% .
 2. The business recorded 9,994 orders with average order value (AOV) of approximately ₹ 1,497.
    
-- PRODUCT PERFORMANCE :1. Eggs, Meat and Fish recorded the highest sales at ₹ 22,67,401 , generating a profit of ₹ 5,67,357.
+- PRODUCT PERFORMANCE :
+1. Eggs, Meat and Fish recorded the highest sales at ₹ 22,67,401 , generating a profit of ₹ 5,67,357.
 2. Snacks generated the highest category level profits of ₹ 5,68,179  with profit margin of 25,395 at category level, despite lower sales than eggs , meat and fish.
 3. Oil and Masalas recorded the lowest category-level profit of ₹4,97,859 and the lowest profit margin of 24.43%.
    
-- PROFITABILITY AND DISCOUNT ANALYSIS :1. Category-level profit does not consistently increase with higher average discounts.
+- PROFITABILITY AND DISCOUNT ANALYSIS :
+1. Category-level profit does not consistently increase with higher average discounts.
 2. Snacks generated the highest average discount at 23.03%, but generated comparatively lower profit.
    
-- GEOGRAPHIC PERFORMANCE :1. WEST was the leading region, generating ₹479,8,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
+- GEOGRAPHIC PERFORMANCE :
+1. WEST was the leading region, generating ₹479,8,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
 2. Kanyakumari recorded highest city-level sales at ₹7,06,784 and Vellore generated the highest city-level profit at ₹1,74,073.
 3. North recorded unusually low sales of ₹1,254 and profit of ₹401.
    
-- SALES TREND ANALYSIS :1. Sales and profit fluctuated over the observed period rather than following a consistent upward trend.
+- SALES TREND ANALYSIS :
+1. Sales and profit fluctuated over the observed period rather than following a consistent upward trend.
+
+
+## Business Recommendations
+
+1. OPTIMIZE PRODUCT CATEGORY PERFORMANCE : maintain strong inventory availability for eggs , meat and fish as it generates the highest category sales. Focus on expanding the snacks category , which generates the highest profit and profit margin despite lower sales than eggs, meat and fish. Investigate the cost structure and pricing strategy of oil and masalas to identify opportunities in improvising profits
+
+2. IMPROVE DISCOUNT STRATEGIES : Review discount policies across categories, particularly Beverages, which has the highest average discount but comparatively lower profit. Analyze product-level profitability before introducing additional discounts. Consider testing targeted promotions instead of applying similar discount strategies across all categories.
+
+3. STRENGTHEN REGIONAL PERFORMANCE : Maintain and strengthen business operations in the WEST region, which contributes the highest sales and profit. Explore opportunities to improve sales performance in EAST and central regions through marketing , product availability and promotions. investigate the unusually low sales recorded in the NORTH region to identify possible data inconsistencies or operational issues. Monitor whether discounts increase sales volumes enough to compensate for reduced margins.
+
+4. FOCUS ON CITY-LEVEL OPPORTUNITIES : Prioritize inventory planning and customer retention strategies in Kanyakumari , the highest sales city. Study the business factors contributing to Vellore's highest city level profit and identify practices that could be replicates in other cities. identify cities with comparatively lower sales and profit for targeted promotional campaigns.
+
+5. MONITOR SALES TRENDS : Analyze periods of significant sales fluctuations to identify possible seasonal patterns or changes in customer demand. Align inventory and promotional planning with periods of stronger sales activity. Regularly monitor sales and profit trend to identify emerging performance issues.
+
+
+ ## Expected business impact 
+
+ These recommendations aim to improve category profitability, optimize discount allocation, strengthen regional sales performance , improve inventory planning  and support data-driven business decisions.
+
+
+
+
+
 
 
