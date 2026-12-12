@@ -33,9 +33,9 @@ Checks done: No missing or duplicate values are found.
 
 
 ## 4. KPI definitions
-1. Total Sales = =SUM('RAW DATA'!H2:H9995) ; sum of total sales.
-2. Total profits = =SUM('RAW DATA'!J2:J9995) : sum of total profit.
-3. Profit Margin % = =SUM('RAW DATA'!J2:J9995)/SUM('RAW DATA'!H2:H9995) ; profits/sales.
+1. Total Sales = SUM('RAW DATA'!H2:H9995) ; sum of total sales.
+2. Total profits = SUM('RAW DATA'!J2:J9995) : sum of total profit.
+3. Profit Margin % = SUM('RAW DATA'!J2:J9995)/SUM('RAW DATA'!H2:H9995) ; profits/sales.
 4. Total orders =COUNTA of all order_ids.
 5. Average order value = total sales/number of orders.
 - [NOTE - FORMULAS ARE USED IN WORKSHEETS AT REQUIRED PLACES ACCORDING TO THE CELL REFERENCES]
@@ -55,17 +55,17 @@ Checks done: No missing or duplicate values are found.
 
 ## 6. Key findings
 - OVERALL BUSINESS PERFORMANCE :
-1. Total sales reached ₹ 14,956,982 , generating a total profit of ₹ 37,47,121 with profit margin approximately 25.02% .
+1. Total sales reached ₹ 14,956,982 , generating a total profit of ₹ 37,47,121 with profit margin approximately 25.05% .
 2. The business recorded 9,994 orders with average order value (AOV) of approximately ₹ 1,497.
    
 - PRODUCT PERFORMANCE :
 1. Eggs, Meat and Fish recorded the highest sales at ₹ 22,67,401 , generating a profit of ₹ 5,67,357.
 2. Snacks generated the highest category level profits of ₹ 5,68,179  with profit margin of 25.39% at category level, despite lower sales than eggs , meat and fish.
-3. Oil and Masalas recorded the lowest category-level profit of ₹4,97,859 and the lowest profit margin of 24.43%.
+3. Oil and Masalas recorded the lowest category-level profit of ₹4,97,895 and the lowest profit margin of 24.43%.
    
 - PROFITABILITY AND DISCOUNT ANALYSIS :
 1. Category-level profit does not consistently increase with higher average discounts.
-2. Snacks generated the highest average discount at 23.03%, but generated comparatively lower profit.
+2. Beverages generated the highest average discount at 23.03%, but generated comparatively lower profit.
    
 - GEOGRAPHIC PERFORMANCE :
 1. WEST was the leading region, generating ₹47,98,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
