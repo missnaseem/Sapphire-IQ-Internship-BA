@@ -19,7 +19,7 @@
 
 
 ## 3. Data preparation- 
-Checks done: No missing and duplicate values are found.
+Checks done: No missing or duplicate values are found.
 
 - Fields I created: 
 1. order_month column is created using exisiting order_date column to analyze monthly sales and profitability trends.
@@ -60,7 +60,7 @@ Checks done: No missing and duplicate values are found.
    
 - PRODUCT PERFORMANCE :
 1. Eggs, Meat and Fish recorded the highest sales at ₹ 22,67,401 , generating a profit of ₹ 5,67,357.
-2. Snacks generated the highest category level profits of ₹ 5,68,179  with profit margin of 25,395 at category level, despite lower sales than eggs , meat and fish.
+2. Snacks generated the highest category level profits of ₹ 5,68,179  with profit margin of 25.39% at category level, despite lower sales than eggs , meat and fish.
 3. Oil and Masalas recorded the lowest category-level profit of ₹4,97,859 and the lowest profit margin of 24.43%.
    
 - PROFITABILITY AND DISCOUNT ANALYSIS :
@@ -68,7 +68,7 @@ Checks done: No missing and duplicate values are found.
 2. Snacks generated the highest average discount at 23.03%, but generated comparatively lower profit.
    
 - GEOGRAPHIC PERFORMANCE :
-1. WEST was the leading region, generating ₹479,8,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
+1. WEST was the leading region, generating ₹47,98,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
 2. Kanyakumari recorded highest city-level sales at ₹7,06,784 and Vellore generated the highest city-level profit at ₹1,74,073.
 3. North recorded unusually low sales of ₹1,254 and profit of ₹401.
    
@@ -102,7 +102,7 @@ Checks done: No missing and duplicate values are found.
 
 ## 10. Project Limitations
 1. Limited data availability - The analysis is completely based on the fields provided in the dataset. Information such as inventory , costs , operating expenses and marketing expenditure is not included.
-2. Discount analysis - The relationship between discounts and profit is does not establish a causation . other factors like product cost and sales volume may influence profits.
+2. Discount analysis - The relationship between discounts and profit is does not establish causation . other factors like product cost and sales volume may influence profits.
 3. Predictive analysis - The project focuses in historical data analysis and does not include sales forecasting or predictive modeling .
 4. Online environment - The project was developed using excel online . Due to its limitations , slicers could not be added to the dashboard. The dashboard provides summary of findings. Detailed analysis , pivot tables, charts and slicers are available on the individual objective worksheets. 
 
