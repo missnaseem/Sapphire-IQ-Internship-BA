@@ -53,5 +53,22 @@ Checks done: No missing and duplicate values are found.
 - OBJ 4 - <img width="1558" height="736" alt="image" src="https://github.com/user-attachments/assets/25875746-fa05-412a-b653-9c6c95cec295" />
 
 
+## 6. Key findings
+- OVERALL BUSINESS PERFORMANCE :
+1. Total sales reached ₹ 14,956,982 , generating a total profit of ₹ 37,47,121 with profit margin approximately 25.02% .
+2. The business recorded 9,994 orders with average order value (AOV) of approximately ₹ 1,497.
+- PRODUCT PERFORMANCE :
+1. Eggs, Meat and Fish recorded the highest sales at ₹ 22,67,401 , generating a profit of ₹ 5,67,357.
+2. Snacks generated the highest category level profits of ₹ 5,68,179  with profit margin of 25,395 at category level, despite lower sales than eggs , meat and fish.
+3. Oil and Masalas recorded the lowest category-level profit of ₹4,97,859 and the lowest profit margin of 24.43%.
+- PROFITABILITY AND DISCOUNT ANALYSIS :
+1. Category-level profit does not consistently increase with higher average discounts.
+2. Snacks generated the highest average discount at 23.03%, but generated comparatively lower profit.
+- GEOGRAPHIC PERFORMANCE :
+1. WEST was the leading region, generating ₹479,8,743 in sales and ₹11,92,005 in profit , whereas EAST ranked second , contributing ₹42,48,368 in sales.
+2. Kanyakumari recorded highest city-level sales at ₹7,06,784 and Vellore generated the highest city-level profit at ₹1,74,073.
+3. North recorded unusually low sales of ₹1,254 and profit of ₹401.
+-SALES TREND ANALYSIS :
+1. Sales and profit fluctuated over the observed period rather than following a consistent upward trend.
 
 
