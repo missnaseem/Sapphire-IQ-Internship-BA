@@ -1,6 +1,7 @@
+# Supermarket Sales analysis Dashboard
+**Student:** SABOORA NASEEM | **Tool used:** Excel
 
-
-
+## Project Overview : 
 
 
 
