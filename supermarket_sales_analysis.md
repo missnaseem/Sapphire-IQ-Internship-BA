@@ -18,6 +18,9 @@
 
 ## 3. Data preparation
 - Checks done: Found 1,463 missing values in item weight. No duplicate records found.
+- Typecasting : Found that all columns have general data type , so , changed general data type into required data type based on the data records present in the respective column.
+- Data Normalization : Found LF , reg , low fat in item type column. converted LF, low fat into Low Fat and reg into Regular using find and replace feature enabling match case option .
+- Imputation : Found 526 - 0 values in item visibility column.
 - Fields I created: [for example Month-Year, Net Sales]
 - How I treated cancelled and returned orders: [your approach and why]
 
