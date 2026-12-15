@@ -17,12 +17,15 @@
 -  Statistical Analysis of Sales
 
 ## 3. Data preparation
+The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was audited and prepared in Excel prior to building PivotTables, KPIs, and dashboard visuals:
 - Checks done: Found 1,463 missing values in item weight. No duplicate records found.
-- Typecasting : Found that all columns have general data type , so , changed general data type into required data type based on the data records present in the respective column.
-- Data Normalization : Found LF , reg , low fat in item type column. converted LF, low fat into Low Fat and reg into Regular using find and replace feature enabling match case option .
-- Imputation : Found 526 - 0 values in item visibility column.
-- Fields I created: [for example Month-Year, Net Sales]
-- How I treated cancelled and returned orders: [your approach and why]
+- Typecasting : Verified and enforced proper data types in the columns.
+- Category Standardization : Standardized inconsistent category labels (LF, low fat to Low Fat ; reg to regular) and trimmed consistent text casing so summary tables, charts and slicers group records accurately .
+- Zero-value Imputation : Handled 526 zero visibility entries (approx 6.2%) in a new adjacent column named Imputed Item Visibility using each products item-wise non-zero average (AVERAGEIFS with ">0") to preserve SKU-level shelf display behaviour.
+- Missing Value Imputation : Filled 1,436 blank item weight cells (approx 17.2%) in a new column (Imputed Item Weight) using item-wise average weight (item identifier), falling back category wise average (item type) when an item had no recorded weight across outlets.
+- Currency formatting : Formatted sales with the Rupee currency symbol for clear executive and dashboard presentation while keeping underlying numeric values intact for calculations.   
+- Fields I created: Imputed Item visibility , Imputed Item Weight.
+- no returned or cancelled order records are found . 
 
 ## 4. KPI definitions
 - Total Sales = [formula or measure]
