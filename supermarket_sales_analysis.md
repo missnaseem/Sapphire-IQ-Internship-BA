@@ -34,9 +34,13 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 
 ## 5. Dashboard preview 
 - Original dataset : [Supermarket Sales Analysis Dashboard (V.2).xlsx](https://github.com/user-attachments/files/36280906/Supermarket.Sales.Analysis.Dashboard.V.2.xlsx)
+- DASHBOARD .XLXS FILE :
+- DASHBOARD SCREENSHOT : 
 - OBJECTIVES:
-- OBJ 1 - <img width="1439" height="383" alt="image" src="https://github.com/user-attachments/assets/901aa3e1-2528-49d2-a8f4-ab6f52e8d553" />
-- OBJ 2 - <img width="1766" height="792" alt="image" src="https://github.com/user-attachments/assets/4eb9223d-be90-4679-b37f-797789258743" />
+- OBJ 1 - <img width="1720" height="627" alt="image" src="https://github.com/user-attachments/assets/041a7b15-17bd-4267-84dd-20ffc6ee98da" />
+- OBJ 2 - <img width="1325" height="702" alt="image" src="https://github.com/user-attachments/assets/bcae9817-a419-49f1-9c2e-7f4513ac17a0" />
+- OBJ 3 -
+- OBJ 4 -
 
 
 
