@@ -34,6 +34,9 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 
 ## 5. Dashboard preview 
 - Original dataset : [Supermarket Sales Analysis Dashboard (V.2).xlsx](https://github.com/user-attachments/files/36280906/Supermarket.Sales.Analysis.Dashboard.V.2.xlsx)
+- OBJECTIVES:
+- OBJ 1 - <img width="1439" height="383" alt="image" src="https://github.com/user-attachments/assets/901aa3e1-2528-49d2-a8f4-ab6f52e8d553" />
+
 
 ## 6. Key findings
 1. [A finding with a number, for example: Category X gives Y% of total sales] 
