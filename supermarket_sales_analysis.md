@@ -39,7 +39,7 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 - OBJECTIVES:
 - OBJ 1 - <img width="1720" height="627" alt="image" src="https://github.com/user-attachments/assets/041a7b15-17bd-4267-84dd-20ffc6ee98da" />
 - OBJ 2 - <img width="1325" height="702" alt="image" src="https://github.com/user-attachments/assets/bcae9817-a419-49f1-9c2e-7f4513ac17a0" />
-- OBJ 3 -
+- OBJ 3 - <img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/ba369678-ce66-4586-910f-cc294238708c" />
 - OBJ 4 -
 
 
