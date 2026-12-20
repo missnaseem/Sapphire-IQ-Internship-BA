@@ -65,37 +65,98 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 
 
 ## 6. Key findings
-1. [A finding with a number, for example: Category X gives Y% of total sales] 
-2. [Finding 2]
-3. 3. [Finding 3]
+- Generated total sales of ₹12.02 lakh across 8,523 product records and 10 outlets.
+- Average sales per record were ₹140.99, with an average product rating of 3.97/5.
+- Fruits & Vegetables and Snack Foods were the top sales-generating categories, while Seafood recorded the lowest sales.
+- Supermarket Type 1 contributed the highest share of total sales at 65.54%.
+- Low Fat products contributed 64.6% of sales, outperforming Regular products across all outlets; OUT035 recorded the highest overall sales.
+- Average sales were ₹140.99, median ₹143.01, with a standard deviation of ₹62.28, showing variation across product records.
+- IQR-based analysis detected no high or low outliers among the 8,523 records.
 
 ## 7. Recommendations
-1. [An action the business can take, and the finding that supports it]
-2. [Recommendation 2]
+1. Prioritize high-performing categories: Maintain appropriate product availability for Fruits & Vegetables and Snack Foods, as they contribute significantly to overall sales.
 
+2. Review low-performing categories: Investigate the reasons behind lower sales in categories such as Seafood. Review product assortment, availability and customer demand before making stocking decisions.
+
+3. Evaluate outlet-level performance: Study the operational practices and product assortment of high-performing outlets such as OUT035 and compare them with lower-performing outlets.
+
+4. Review product assortment by fat content: Since Low Fat products contribute a larger share of sales, examine their availability and assortment across outlets while continuing to monitor Regular product demand.
+
+5. Avoid relying on visibility alone: Since the correlation between visibility and sales is almost zero, product visibility should not be treated as the only factor when making merchandising decisions.
+
+6. Monitor average sales alongside total sales: Evaluate both total sales and average sales per record to distinguish high sales volume from stronger average record-level performance.
+
+7. Conduct regular performance reviews: Use the dashboard periodically to identify changes in category and outlet performance.
+
+   
 ## 8. Expected Business impact
+- Implementing the recommendations could support the following business outcomes:
 
-## 9. How to use the dashboard [Which slicers and filters exist and what they do]
+1. Improved product assortment: Better alignment of product availability with observed category-level sales patterns.
 
-## 10. Limitations [What the dashboard does not cover]
+2. Better outlet-level decisions: Identification of outlets and formats that require further performance investigation.
 
+3. More informed merchandising: Reduced dependence on visibility alone when evaluating product performance.
 
+4. Improved sales monitoring: Regular tracking of average sales, total sales and category contributions.
 
+5. Better resource allocation: Management can prioritize further investigation of high- and low-performing categories and outlets.
 
+6.Evidence-based planning: Statistical analysis can help management understand sales distribution and identify potential unusual records when they occur.
 
-
-
-
-
-
-
-
-
+7.These are expected benefits, not measured improvements. Actual business impact would need to be evaluated after implementing the recommendations.
 
 
 
+## 9. How to use the dashboard
+
+- The dashboard is designed to help management explore sales performance through key metrics, visualizations and interactive filters.
+
+Step 1: Review Overall Performance
+
+Begin with the KPI cards to understand total sales, average sales, product ratings and other key performance indicators.
+
+Step 2: Explore Category Performance
+
+Use the category-wise sales charts to identify leading and low-contributing product categories.
+
+Step 3: Compare Outlet Performance
+
+Review outlet-level and outlet-type visualizations to understand how sales contributions differ across locations and outlet formats.
+
+Step 4: Analyze Product Fat Content
+
+Compare Low Fat and Regular product sales across outlets to understand their respective contributions.
+
+Step 5: Examine Visibility and Sales
+
+Use the scatter plot and correlation result to explore the relationship between product visibility and sales.
+
+Step 6: Review Statistical Distribution
+
+Use the histogram to understand the distribution of sales values and the IQR analysis to review potential outliers.
+
+Step 7: Apply Interactive Filters
+
+Use available slicers to filter the dashboard by relevant product categories and outlet types. Compare the results under different selections to explore specific business questions.
 
 
+## 10. Limitations 
 
+The analysis provides useful insights into sales performance, but certain limitations should be considered:
 
+- Limited time information: The dataset does not contain transaction dates, so monthly, seasonal and year-over-year sales trends cannot be examined.
 
+- No profit or cost information: The dataset contains sales values but does not provide product costs, expenses or profit margins. Therefore, profitability cannot be evaluated.
+
+- No customer-level information: Customer identifiers and demographic details are unavailable, limiting customer segmentation and purchasing behaviour analysis.
+
+- No discount information: The dataset does not include discount details, so the impact of promotional pricing on sales cannot be measured.
+
+- Limited sales relationship analysis: Correlation measures linear association and does not establish causation. Other factors may influence sales.
+
+- Missing data treatment: Missing item weights and zero visibility values were handled through imputation. Imputed values are estimates and may differ from the original values.
+
+- No inventory information: Stock levels and stockout records are unavailable, preventing direct analysis of inventory efficiency and product availability.
+
+- Scope of outlier analysis: No outliers were detected using the IQR method, but this does not guarantee that every record is free from unusual business behaviour.
