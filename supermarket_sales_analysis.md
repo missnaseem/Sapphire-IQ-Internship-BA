@@ -24,13 +24,32 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 - Zero-value Imputation : Handled 526 zero visibility entries (approx 6.2%) in a new adjacent column named Imputed Item Visibility using each products item-wise non-zero average (AVERAGEIFS with ">0") to preserve SKU-level shelf display behaviour.
 - Missing Value Imputation : Filled 1,436 blank item weight cells (approx 17.2%) in a new column (Imputed Item Weight) using item-wise average weight (item identifier), falling back category wise average (item type) when an item had no recorded weight across outlets.
 - Currency formatting : Formatted sales with the Rupee currency symbol for clear executive and dashboard presentation while keeping underlying numeric values intact for calculations.   
-- Fields I created: Imputed Item visibility , Imputed Item Weight.
+- Fields I created: Imputed Item visibility , Imputed Item Weight , sales classification (for outlier analysis).
 - no returned or cancelled order records are found . 
 
 ## 4. KPI definitions
-- Total Sales = [formula or measure]
-- Profit Margin % = [formula or measure]
-- Return Rate % = [formula or measure]
+- TOTAL SALES REVENUE : =SUM('BlinkIT Grocery Data'!M2:M8524)
+- AVG SALES VALUE PER RECORD : =SUM('BlinkIT Grocery Data'!M2:M8524)/COUNT('BlinkIT Grocery Data'!M2:M8524)
+- AVG VISIBILITY OF PRODUCTS : =AVERAGE('BlinkIT Grocery Data'!I2:I8524)
+- TOTAL PRODUCTS : =COUNTA(UNIQUE('BlinkIT Grocery Data'!B2:B8524))
+- TOTAL OUTLETS : =COUNTA(UNIQUE('BlinkIT Grocery Data'!E2:E8524))
+- AVG PRODUCT RATING : =AVERAGE('BlinkIT Grocery Data'!O2:O8524)
+- AVG SALES PER OUTLET : =SUM('BlinkIT Grocery Data'!M2:M8524)/COUNTA(UNIQUE('BlinkIT Grocery Data'!E2:E8524))
+- SALES CONTRIBUTION : =sum_of_sales/grand_total
+- CORRELATION BETWEEN ITEM VISIBILITY AND SALES : =CORREL('BlinkIT Grocery Data'!J2:J8524,'BlinkIT Grocery Data'!M2:M8524)
+- AVG SALES : =AVERAGE('BlinkIT Grocery Data'!M2:M8524)
+- MEDIAN SALES : =MEDIAN('BlinkIT Grocery Data'!M2:M8524)
+- MINIMUM SALES : =MIN('BlinkIT Grocery Data'!M2:M8524)
+- MAXIMUM SALES : =MAX('BlinkIT Grocery Data'!M2:M8524)
+- RANGE : =maximum_sales_value - minimum_sales_value
+- VARIANCE : =VAR.S('BlinkIT Grocery Data'!M2:M8524)
+- STANDARD DEVIATION : =STDEV.S('BlinkIT Grocery Data'!M2:M8524)
+- COEFFICENT OF VARIATION : =standard_deviation_value/average_sales_value
+- Q1 : =QUARTILE.INC('BlinkIT Grocery Data'!M2:M8524,1)
+- Q3 : =QUARTILE.INC('BlinkIT Grocery Data'!M2:M8524,3)
+- IQR(INTERQUARTILE RANGE) : =Q3-Q1
+- LOWER LIMIT : =Q1-1.5*IQR
+- UPPER LIMIT : =Q3+1.5*IQR
 
 ## 5. Dashboard preview 
 - Original dataset : [Supermarket Sales Analysis Dashboard (V.2).xlsx](https://github.com/user-attachments/files/36280906/Supermarket.Sales.Analysis.Dashboard.V.2.xlsx)
@@ -42,8 +61,6 @@ The dataset (**BlinkIT Grocery Data**, `8,523` records across `12` columns) was 
 - OBJ 2 - <img width="1325" height="702" alt="image" src="https://github.com/user-attachments/assets/bcae9817-a419-49f1-9c2e-7f4513ac17a0" />
 - OBJ 3 - <img width="1300" height="652" alt="image" src="https://github.com/user-attachments/assets/ba369678-ce66-4586-910f-cc294238708c" />
 - OBJ 4 - <img width="673" height="455" alt="image" src="https://github.com/user-attachments/assets/1e519195-3ce5-4b70-b6b7-0db0b33110b3" />
-
-
 
 
 ## 6. Key findings
