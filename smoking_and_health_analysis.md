@@ -99,6 +99,35 @@ The original numerical values were retained rather than automatically removing p
 **Preparation Tools:** Power BI, Power Query Editor, M Language, Statistical Profiling, and IQR Method.
 
 ## POWER QUERY OVERVIEW
+- APPLIED STEPS :<img width="188" height="256" alt="Screenshot 2026-12-23 234038" src="https://github.com/user-attachments/assets/ac968a77-0483-4c7a-9bc9-6a80058a068b" />
+- QUERIES WRITTEN : <img width="142" height="142" alt="Screenshot 2026-12-23 234050" src="https://github.com/user-attachments/assets/5f385223-68ab-406e-8007-0f3ef72fcc6c" />
+### HEALTH INDICATOR STATISTICAL PROFILING
+- BMI - <img width="536" height="187" alt="Screenshot 2026-12-23 234135" src="https://github.com/user-attachments/assets/0a40640e-80df-4c46-bedf-39cd5ed394dc" />
+- CHOLESTROL - <img width="549" height="180" alt="Screenshot 2026-12-23 234129" src="https://github.com/user-attachments/assets/7fae3dda-1db5-47d5-bbe6-3eae472d246b" />
+- SYSTOLIC BLOOD PRESSURE - <img width="565" height="189" alt="Screenshot 2026-12-23 234140" src="https://github.com/user-attachments/assets/d2683f6f-eeb6-4d32-8cf2-cc4725f56906" />
+- DIASTOLIC BLOOD PRESSURE - <img width="569" height="200" alt="Screenshot 2026-12-23 234147" src="https://github.com/user-attachments/assets/6b2c0e45-d291-4a91-8cff-f613535e85ce" />
+- RESTING HEART RATE BPM - <img width="560" height="177" alt="Screenshot 2026-12-23 234153" src="https://github.com/user-attachments/assets/8586f91c-47b6-478b-992f-28b2dac1198a" />
+
+## M LANGUAGE CODES 
+- BMI -  let
+    Source = Smoking_Health_Analysis,
+    BMIValues = List.RemoveNulls(Source[BMI]),
+    Q1 = List.Percentile(BMIValues, 0.25),
+    Q3 = List.Percentile(BMIValues, 0.75),
+    IQR = Q3 - Q1,
+    LowerBound = Q1 - (1.5 * IQR),
+    UpperBound = Q3 + (1.5 * IQR)
+in
+    [
+        Q1 = Q1,
+        Q3 = Q3,
+        IQR = IQR,
+        LowerBound = LowerBound,
+        UpperBound = UpperBound
+    ]
+
+
+
 ## KPI DEFINATIONS
 ## DAX MEASURES
 ## DASHBOARD OVERVIEW
