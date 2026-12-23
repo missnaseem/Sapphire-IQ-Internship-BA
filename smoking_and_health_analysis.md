@@ -284,6 +284,114 @@ The IQR calculations established separate statistical reference boundaries for a
 
 **Important:** Potential outliers were flagged for investigation rather than automatically removed. The original measurements were retained for further analysis.
 
+### 2. Outlier Classification Using Custom Columns
+
+After calculating IQR boundaries, five custom columns were created in Power Query using `Table.AddColumn()` to classify potential outliers in the health indicators.
+
+#### 2.1 BMI Outlier Classification
+
+**Purpose:** Identify BMI observations falling outside the calculated IQR boundaries.
+
+**Thresholds:**
+- Below 13.3 → Lower Potential Outlier
+- Above 39.7 → Potential Higher Outlier
+- Otherwise → Within Range
+
+```
+= Table.AddColumn(
+    #"Changed Type",
+    "BMI_outlier_flag",
+    each
+        if [BMI] < 13.3 then "Lower Potential Outlier"
+        else if [BMI] > 39.7 then "Potential Higher Outlier"
+        else "Within Range"
+)
+```
+
+#### 2.2 Total Cholesterol Outlier Classification
+
+**Purpose:** Flag unusually low or high total cholesterol measurements.
+
+**Thresholds:**
+- Below 109 → Lower Potential Outlier
+- Above 285 → Higher Potential Outlier
+- Otherwise → Within Range
+
+```
+= Table.AddColumn(
+    #"Filtered Rows",
+    "Cholestrol_outlier_flag",
+    each
+        if [Total_Cholesterol_mg_dL] < 109 then "Lower Potential Outlier"
+        else if [Total_Cholesterol_mg_dL] > 285 then "Higher Potential Outlier"
+        else "Within Range"
+)
+```
+
+#### 2.3 Systolic Blood Pressure Outlier Classification
+
+**Purpose:** Identify potential outliers in systolic blood pressure readings.
+
+**Thresholds:**
+- Below 81.5 → Lower Potential Outlier
+- Above 165.5 → Higher Potential Outlier
+- Otherwise → Within Range
+
+```
+= Table.AddColumn(
+    #"Reordered Columns2",
+    "Systole_BP_Outlier",
+    each
+        if [Systolic_BP_mmHg] < 81.5 then "Lower Potential Outlier"
+        else if [Systolic_BP_mmHg] > 165.5 then "Higher Potential Outlier"
+        else "Within Range"
+)
+```
+
+#### 2.4 Diastolic Blood Pressure Outlier Classification
+
+**Purpose:** Classify diastolic blood pressure readings based on the calculated IQR boundaries.
+
+**Thresholds:**
+- Below 51.5 → Lower Potential Outlier
+- Above 103.5 → Higher Potential Outlier
+- Otherwise → Within Range
+
+```
+= Table.AddColumn(
+    #"Reordered Columns1",
+    "Diastolic_BP_Outlier_Flags",
+    each
+        if [Diastolic_BP_mmHg] < 51.5 then "Lower Potential Outlier"
+        else if [Diastolic_BP_mmHg] > 103.5 then "Higher Potential Outlier"
+        else "Within Range"
+)
+```
+
+#### 2.5 Resting Heart Rate Outlier Classification
+
+**Purpose:** Identify potential outliers in resting heart rate measurements.
+
+**Thresholds:**
+- Below 41 bpm → Lower Potential Outlier
+- Above 103 bpm → Higher Potential Outlier
+- Otherwise → Within Range
+
+```
+= Table.AddColumn(
+    #"Renamed Columns",
+    "Resting_Heart_Rate_bpm_Outlier_Analysis",
+    each
+        if [Resting_Heart_Rate_bpm] < 41 then "Lower Potential Outlier"
+        else if [Resting_Heart_Rate_bpm] > 103 then "Higher Potential Outlier"
+        else "Within Range"
+)
+```
+
+### 2.6 Analytical Outcome
+
+Five new categorical columns were created to classify potential outliers across the selected health indicators. These classifications support further investigation, comparison, and visualization without deleting the original measurements.
+
 
 ## KPI DEFINATIONS
 ## DAX MEASURES
