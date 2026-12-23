@@ -108,15 +108,42 @@ The original numerical values were retained rather than automatically removing p
 - DIASTOLIC BLOOD PRESSURE - <img width="569" height="200" alt="Screenshot 2026-12-23 234147" src="https://github.com/user-attachments/assets/6b2c0e45-d291-4a91-8cff-f613535e85ce" />
 - RESTING HEART RATE BPM - <img width="560" height="177" alt="Screenshot 2026-12-23 234153" src="https://github.com/user-attachments/assets/8586f91c-47b6-478b-992f-28b2dac1198a" />
 
-## M LANGUAGE CODES 
-- BMI -  let
+## Power Query – M Language Implementation
+
+### 1. Statistical Outlier Analysis Using IQR
+
+The Interquartile Range (IQR) method was implemented in Power Query using M Language to calculate statistical boundaries and identify potential outliers in five numerical health indicators.
+
+**Methodology:**
+
+- Q1 (First Quartile): 25th percentile of the data.
+- Q3 (Third Quartile): 75th percentile of the data.
+- IQR: Difference between Q3 and Q1.
+- Lower Bound: Q1 − (1.5 × IQR).
+- Upper Bound: Q3 + (1.5 × IQR).
+
+Values below the lower bound or above the upper bound are flagged as potential outliers.
+
+### 1.1 BMI – IQR Calculation
+
+**Purpose:** Calculate the statistical boundaries for BMI values to identify unusually low or high observations.
+
+```
+let
     Source = Smoking_Health_Analysis,
+
     BMIValues = List.RemoveNulls(Source[BMI]),
+
     Q1 = List.Percentile(BMIValues, 0.25),
+
     Q3 = List.Percentile(BMIValues, 0.75),
+
     IQR = Q3 - Q1,
+
     LowerBound = Q1 - (1.5 * IQR),
+
     UpperBound = Q3 + (1.5 * IQR)
+
 in
     [
         Q1 = Q1,
@@ -125,7 +152,137 @@ in
         LowerBound = LowerBound,
         UpperBound = UpperBound
     ]
+```
 
+### 1.2 Total Cholesterol – IQR Calculation
+
+**Purpose:** Determine the statistical boundaries for total cholesterol measurements.
+
+```
+let
+    Source = Smoking_Health_Analysis,
+
+    Values = List.RemoveNulls(Source[Total_Cholesterol_mg_dL]),
+
+    Q1 = List.Percentile(Values, 0.25),
+
+    Q3 = List.Percentile(Values, 0.75),
+
+    IQR = Q3 - Q1,
+
+    LowerBound = Q1 - (1.5 * IQR),
+
+    UpperBound = Q3 + (1.5 * IQR)
+
+in
+    [
+        Q1 = Q1,
+        Q3 = Q3,
+        IQR = IQR,
+        LowerBound = LowerBound,
+        UpperBound = UpperBound
+    ]
+```
+
+### 1.3 Systolic Blood Pressure – IQR Calculation
+
+**Purpose:** Calculate the lower and upper statistical boundaries for systolic blood pressure readings.
+
+```
+let
+    Source = Smoking_Health_Analysis,
+
+    Values = List.RemoveNulls(Source[Systolic_BP_mmHg]),
+
+    Q1 = List.Percentile(Values, 0.25),
+
+    Q3 = List.Percentile(Values, 0.75),
+
+    IQR = Q3 - Q1,
+
+    LowerBound = Q1 - (1.5 * IQR),
+
+    UpperBound = Q3 + (1.5 * IQR)
+
+in
+    [
+        Q1 = Q1,
+        Q3 = Q3,
+        IQR = IQR,
+        LowerBound = LowerBound,
+        UpperBound = UpperBound
+    ]
+```
+
+### 1.4 Diastolic Blood Pressure – IQR Calculation
+
+**Purpose:** Identify potential statistical outliers in diastolic blood pressure readings.
+
+```
+let
+    Source = Smoking_Health_Analysis,
+
+    Values = List.RemoveNulls(Source[Diastolic_BP_mmHg]),
+
+    Q1 = List.Percentile(Values, 0.25),
+
+    Q3 = List.Percentile(Values, 0.75),
+
+    IQR = Q3 - Q1,
+
+    LowerBound = Q1 - (1.5 * IQR),
+
+    UpperBound = Q3 + (1.5 * IQR)
+
+in
+    [
+        Q1 = Q1,
+        Q3 = Q3,
+        IQR = IQR,
+        LowerBound = LowerBound,
+        UpperBound = UpperBound
+    ]
+```
+
+### 1.5 Resting Heart Rate – IQR Calculation
+
+**Purpose:** Calculate statistical boundaries for resting heart rate measurements and investigate unusual observations.
+
+```
+let
+    Source = Smoking_Health_Analysis,
+
+    Values = List.RemoveNulls(Source[Resting_Heart_Rate_bpm]),
+
+    Q1 = List.Percentile(Values, 0.25),
+
+    Q3 = List.Percentile(Values, 0.75),
+
+    IQR = Q3 - Q1,
+
+    LowerBound = Q1 - (1.5 * IQR),
+
+    UpperBound = Q3 + (1.5 * IQR)
+
+in
+    [
+        Q1 = Q1,
+        Q3 = Q3,
+        IQR = IQR,
+        LowerBound = LowerBound,
+        UpperBound = UpperBound
+    ]
+```
+
+### Analytical Outcome
+
+The IQR calculations established separate statistical reference boundaries for all five health indicators. These boundaries were subsequently used to classify observations into:
+
+- Lower Potential Outlier
+- Higher Potential Outlier
+- Within Range
+
+**Important:** Potential outliers were flagged for investigation rather than automatically removed. The original measurements were retained for further analysis.
 
 
 ## KPI DEFINATIONS
